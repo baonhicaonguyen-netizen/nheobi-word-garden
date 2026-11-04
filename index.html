@@ -136,9 +136,45 @@ body.dark .prompt-flag,body.dark .model-intro strong{color:#9ae1d0}
 .brandsub{font-weight:650;letter-spacing:.01em}
 @media(max-width:690px){.brandname{font-size:.92rem;line-height:1.17}.brandsub{display:block;font-size:.62rem}.bar{gap:7px}.brandicon{flex-shrink:0}.bar-right{gap:5px}.mini{padding:7px 8px;font-size:.73rem}}
 @media(max-width:345px){.brandname{font-size:.83rem}.brandsub{font-size:.56rem}.brandicon{width:31px;height:31px}}
+
+/* Profile and guide additions */
+/* Onboarding, shared-device profiles, and global website visit counter */
+.nheo-actions{display:flex;gap:7px;align-items:center}
+.nheo-actions .mini{font-size:.8rem}
+.nheo-profile-button{max-width:200px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.nheo-counter{display:inline-flex;align-items:center;gap:5px;background:#fff9e8;border:1px solid #eedcbc;border-radius:9px;padding:7px 10px;color:#756036;font-size:.83rem;font-weight:780}
+.nheo-counter small{display:block;font-weight:500;font-size:.68rem;color:#87765b;margin-left:3px}
+.nheo-dialog-open{overflow:hidden}
+.nheo-backdrop[hidden]{display:none!important}
+.nheo-backdrop{position:fixed;z-index:2000;inset:0;background:#102a26b8;display:flex;align-items:center;justify-content:center;padding:12px;overflow-y:auto}
+.nheo-dialog{position:relative;max-height:min(94vh,780px);overflow:auto;background:#fffdf8;border-radius:22px;box-shadow:0 20px 65px #0004;width:min(100%,570px);padding:26px;color:#23433e}
+.nheo-dialog h2{font-size:1.48rem;line-height:1.27;margin:8px 0 12px;letter-spacing:-.02em}
+.nheo-dialog p{font-size:.94rem;line-height:1.78;margin:8px 0}
+.nheo-dialog button{cursor:pointer}
+.nheo-dialog button:focus-visible{outline:3px solid #efb46b;outline-offset:2px}
+.nheo-modal-tag{color:#367e6d;font-weight:900;letter-spacing:.08em;font-size:.75rem}
+.nheo-guide-hero{font-size:2.8rem;margin-top:15px}
+.nheo-guide-hint{margin-top:18px;background:#eaf6ef;color:#366054;padding:13px 15px;border-radius:13px;font-size:.86rem;line-height:1.7}
+.nheo-guide-controls{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:20px}
+.nheo-guide-controls button,.nheo-create-btn{padding:10px 15px;background:#138778;color:white;border:1px solid #138778;border-radius:12px;font-weight:800}
+.nheo-guide-controls button:disabled{opacity:.37;cursor:not-allowed}
+.nheo-secondary-btn{background:#f5f7f3!important;color:#405850!important;border-color:#d6e1d8!important}
+.nheo-guide-dot{width:7px;height:7px;border-radius:9px;background:#d3e3da;display:inline-block;margin:0 3px}
+.nheo-guide-dot.active{width:18px;background:#159380}
+.nheo-profile-choice{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid #d8e6db;border-radius:13px;background:#fff;width:100%;padding:12px;text-align:left;margin:7px 0;color:#214b3c;font-size:.92rem}
+.nheo-profile-choice:hover{background:#ecf8f0}
+.nheo-profile-choice small{display:block;color:#5f8a7d;font-size:.72rem;margin-top:4px}
+.nheo-profile-create{display:flex;gap:8px;margin:15px 0 5px}
+.nheo-profile-create input{flex:1;min-width:0;border:1px solid #cadcd0;border-radius:12px;padding:11px 12px}
+.nheo-profile-foot{font-size:.77rem;color:#738078;line-height:1.55;margin-top:10px}
+.nheo-modal-close{position:absolute;top:13px;right:13px;border:1px solid #d7e5dc;border-radius:50%;background:#fff;width:35px;height:35px;display:grid;place-items:center;font-size:1.1rem;color:#466a5e}
+.nheo-error{color:#b44743;font-size:.79rem;min-height:1em}
+.dark .nheo-counter{background:#3d3b27;color:#e6dcaa;border-color:#665b42}
+@media(max-width:690px){.nheo-actions{gap:4px;margin-left:auto}.nheo-actions .mini{padding:7px;font-size:.72rem}.nheo-profile-button{max-width:118px}.nheo-compact-label{display:none}.nheo-dialog{padding:23px 17px}.nheo-dialog h2{font-size:1.34rem}.nheo-counter{font-size:.76rem;padding:6px 8px}.nheo-profile-create{flex-direction:column}}
+
 </style></head><body>
-<header><div class="wrap bar"><div class="brandicon" aria-hidden="true">🌷</div><div><div class="brandname">Nheo Bí’s Word Garden</div><div class="brandsub">English Writing Corner · B1.1</div></div><div class="bar-right"><button class="mini" id="darkBtn" title="Chế độ sáng/tối">☾</button><button class="mini" id="resetBtn" title="Làm mới lựa chọn">⌂ Bài đầu</button></div></div></header>
-<div class="wrap"><div class="hero"><div class="hero-text"><div class="eyebrow">NHEO BÍ’S WORD GARDEN · ENGLISH WRITING CORNER · UNIT 1</div><h1>Học từng câu.<br><b>Hiểu từng cấu trúc.</b></h1><p>107 bài có đề mồi. Đọc <b>nghĩa tiếng Việt của mọi đoạn</b>, tra từ không cần mạng, học ngữ pháp theo nhóm, <b>lưu từ/công thức</b> và luyện viết lại cả câu.</p><div class="statline"><span class="stat" id="nTopics">107 chủ đề</span><span class="stat">109–122 từ / đoạn</span><span class="stat">Học offline · không cần tài khoản</span></div></div><div class="hero-graphic"><svg viewBox="0 0 310 220" fill="none" aria-hidden="true"><circle cx="174" cy="79" r="65" fill="#f8e4a0"/><path d="M0 160C69 111 126 172 181 148C226 128 260 136 310 118V220H0V160Z" fill="#8dd2c1"/><path d="M0 178C65 138 124 189 187 167C235 150 270 155 310 144V220H0V178Z" fill="#3cae9b"/><rect x="100" y="45" width="133" height="123" rx="13" transform="rotate(12 100 45)" fill="#fffdfa" stroke="#c8d6ca" stroke-width="3"/><path d="M120 81L206 99M115 101L201 119M111 122L192 140" stroke="#aec7bc" stroke-width="5" stroke-linecap="round"/><path d="M154 50L191 42L203 54L165 63L154 50Z" fill="#ef8d78"/><path d="M153 49L139 15" stroke="#df766c" stroke-width="7" stroke-linecap="round"/></svg></div></div>
+<header><div class="wrap bar"><div class="brandicon" aria-hidden="true">🌷</div><div><div class="brandname">Nheo Bí’s Word Garden</div><div class="brandsub">English Writing Corner · B1.1</div></div><div class="bar-right nheo-actions"><button class="mini nheo-profile-button" id="nheoProfileButton" type="button" title="Chọn người học">👤 Hồ sơ</button><button class="mini" id="nheoGuideButton" type="button" title="Xem hướng dẫn sử dụng">❔<span class="nheo-compact-label"> Hướng dẫn</span></button><button class="mini" id="darkBtn" title="Chế độ sáng/tối">☾</button><button class="mini" id="resetBtn" title="Làm mới lựa chọn">⌂ Bài đầu</button></div></div></header>
+<div class="wrap"><div class="hero"><div class="hero-text"><div class="eyebrow">NHEO BÍ’S WORD GARDEN · ENGLISH WRITING CORNER · UNIT 1</div><h1>Học từng câu.<br><b>Hiểu từng cấu trúc.</b></h1><p>107 bài có đề mồi. Đọc <b>nghĩa tiếng Việt của mọi đoạn</b>, tra từ không cần mạng, học ngữ pháp theo nhóm, <b>lưu từ/công thức</b> và luyện viết lại cả câu.</p><div class="statline"><span class="nheo-counter" title="Mỗi lần mở hoặc tải lại trang online tính một lượt; không phải số người duy nhất">📈 Tổng lượt mở: <strong id="nheoGlobalVisits">—</strong><small id="nheoCounterStatus" aria-live="polite">Đang kiểm tra...</small></span><span class="stat" id="nTopics">107 chủ đề</span><span class="stat">109–122 từ / đoạn</span><span class="stat">Học offline · hồ sơ riêng trên thiết bị</span></div></div><div class="hero-graphic"><svg viewBox="0 0 310 220" fill="none" aria-hidden="true"><circle cx="174" cy="79" r="65" fill="#f8e4a0"/><path d="M0 160C69 111 126 172 181 148C226 128 260 136 310 118V220H0V160Z" fill="#8dd2c1"/><path d="M0 178C65 138 124 189 187 167C235 150 270 155 310 144V220H0V178Z" fill="#3cae9b"/><rect x="100" y="45" width="133" height="123" rx="13" transform="rotate(12 100 45)" fill="#fffdfa" stroke="#c8d6ca" stroke-width="3"/><path d="M120 81L206 99M115 101L201 119M111 122L192 140" stroke="#aec7bc" stroke-width="5" stroke-linecap="round"/><path d="M154 50L191 42L203 54L165 63L154 50Z" fill="#ef8d78"/><path d="M153 49L139 15" stroke="#df766c" stroke-width="7" stroke-linecap="round"/></svg></div></div>
 <div class="layout"><aside class="sidebar panel" id="sidebar"><div class="sidebar-head"><span class="side-title">📚 Thư viện bài học</span><input class="search" id="searchInput" placeholder="Tìm: đi biển, quà, family..." aria-label="Tìm chủ đề"><button class="mini mobile-show" id="toggleSide">⌄</button></div><div class="chiplist" id="chips"></div><div class="topics-list" id="topicsList"></div><div class="aside-foot"><div id="progressText">Chưa đánh dấu bài nào</div><div class="progressband"><div class="track"><div class="fill" id="progressFill"></div></div><span class="pbarlabel" id="progressPct">0%</span></div></div></aside>
 <main class="content"><nav class="jump-links"><a href="#analysisPanel">🔎 Học từng câu</a><a href="#dictionaryPanel">📚 Tra từ offline</a><a href="#grammarPanel">📐 Ngữ pháp</a><a href="#sentenceTrainingPanel">🧩 Ghép & viết câu</a><a href="#savedPanel">⭐ Sổ lưu</a><a href="#emailDraft">✍️ Viết email</a></nav><section class="panel cardpad"><div class="lesson-top"><span class="pill" id="lessonCat">Của riêng em</span><span class="pill secondary" id="lessonLength">100 từ</span><span class="pill secondary" id="lessonPriority">Bài mới</span></div><div class="lesson-head"><div><h2 id="lessonTitle">Đà Nẵng</h2><p class="en-title" id="lessonTitleEn"></p></div><div class="lesson-actions"><button class="action" id="favBtn" title="Yêu thích">☆ Lưu</button><button class="action" id="doneBtn" title="Đánh dấu đã thuộc">✓ Đã học</button><button class="action" id="copyBtn" title="Sao chép đoạn văn">⎘ Copy</button><button class="action" id="editBtn" title="Chỉnh đoạn văn này">✎ Sửa</button><button class="action" id="restoreBtn" title="Khôi phục bài gốc" style="display:none">↶ Gốc</button></div></div><div class="source-note" id="sourceNote" style="display:none"></div><section class="prompt-card" id="promptCard" aria-label="Đề mồi tương ứng với bài học"><div class="prompt-top"><span class="prompt-flag">✉ EXAM TASK · ĐỀ MỒI</span><span class="prompt-note">Đề luyện tự biên soạn · không phải đề Cambridge chính thức</span></div><div class="prompt-email"><div class="prompt-envelope"><div><strong>From:</strong> <span id="promptFrom"></span></div><div><strong>Subject:</strong> <span id="promptSubject"></span></div></div><div class="prompt-message"><p>Hi!</p><p id="promptIntro"></p><div class="prompt-questions" id="promptQuestions"></div><p>Write back soon!<br><strong id="promptSignature"></strong></p></div></div><div class="prompt-vn"><strong>🎯 Nhiệm vụ của em:</strong> Đọc email, tìm đủ <b>3 ý cần trả lời</b>. Văn mẫu 100 từ bên dưới chỉ là ngân hàng ý — khi thi, em cần viết một email hoàn chỉnh 140–190 từ.</div><div class="prompt-actions"><button class="plainbtn" id="promptToggle">🙈 Ẩn đề mồi</button><button class="plainbtn" id="promptCopy">⎘ Sao chép đề</button><button class="action primary" id="promptWrite">✍️ Tập viết email theo đề này</button></div><div class="prompt-review"><div class="prompt-reviewhead"><span>Em đã trả lời đủ 3 ý trong bản nháp chưa?</span><span id="promptProgress">0/3</span></div><div id="promptChecklist" class="prompt-checklist"></div></div></section><div class="model-intro"><strong>📖 ĐOẠN VĂN MẪU ~100 TỪ</strong><span class="small muted">Dùng để lấy ý và phân tích câu, không sao chép nguyên văn cho mọi đề.</span></div><div class="hl-legend"><span class="small muted"><b>Highlight:</b></span><button class="legendbtn" data-kind="gram"><span class="dot gram"></span> Thì & ngữ pháp</button><button class="legendbtn" data-kind="expr"><span class="dot expr"></span> Expressions</button><button class="legendbtn" data-kind="pv"><span class="dot pv"></span> Phrasal verbs</button><button class="legendbtn" data-kind="idiom"><span class="dot idiom"></span> Idioms</button><button class="legendbtn" data-kind="coll"><span class="dot coll"></span> Collocations</button><button class="legendbtn" data-kind="vocab"><span class="dot vocab"></span> Từ vựng</button></div><div class="pv-score" id="pvScore" aria-live="polite"></div><details class="exam-criteria"><summary>📘 Đối chiếu đúng yêu cầu Unit 1 (SB tr.14–15, WB tr.9)</summary><div><b>Trong bài mẫu:</b> chú ý idioms, phrasal verbs, collocations, câu gợi ý và nối ý. <b>Khi hoàn thành email 140–190 từ:</b> (1) trả lời đủ yêu cầu trong đề mồi; (2) dùng giọng thân mật và contractions; (3) chọn phrasal verbs/idioms phù hợp, không nhồi từ; (4) đặt câu hỏi trực tiếp nếu phù hợp; (5) kiểm tra động từ, giới từ và số từ. <i>Sách không quy định số lượng phrasal verbs tối thiểu.</i></div></details><details class="unit1-phrases"><summary>📝 Học đúng Useful Language trong sách (mở để xem)</summary><div class="phrase-grid">
 <div><b>1. Mở/kết email thân mật</b><p>Hi! · Guess what? · Anyway, ... · I can't wait to ... · Keep in touch! · Take care!</p></div>
@@ -961,8 +997,7 @@ body.dark .prompt-flag,body.dark .model-intro strong{color:#9ae1d0}
       "Riêng mình rất muốn làm sổ kỷ niệm để mọi người ký tên.",
       "Ngay cả khi mỗi người đi con đường riêng, chúng ta vẫn có thể giữ liên lạc.",
       "Ta có thể cùng làm album ảnh và nhìn lại những kỷ niệm đẹp.",
-      "Đó sẽ là kết thúc đặc biệt cho thời gian học cùng nhau."
-    ]
+      "Đó sẽ là kết thúc đặc biệt cho thời gian học cùng nhau."    ]
   },
   {
     "id": 25,
@@ -997,7 +1032,8 @@ body.dark .prompt-flag,body.dark .model-intro strong{color:#9ae1d0}
       "Mình chắc sẽ có khoảng thời gian tuyệt vời!"
     ]
   },
-  {    "id": 26,
+  {
+    "id": 26,
     "category": "Địa điểm & giải trí",
     "title": "Café or cinema?",
     "vi": "Đi cà phê hay xem phim",
@@ -1960,8 +1996,7 @@ body.dark .prompt-flag,body.dark .model-intro strong{color:#9ae1d0}
   },
   {
     "id": 55,
-    "category": "Du lịch & vấn đề",
-    "title": "When a trip is cancelled",
+    "category": "Du lịch & vấn đề",    "title": "When a trip is cancelled",
     "vi": "Chuyến đi bị hủy",
     "paragraph": "I'm really disappointed that our trip has been cancelled, but I think we can still make the most of the weekend. First, we should contact the hotel or transport company to find out whether we can get a refund or change our booking. If the cancellation is caused by bad weather, it's safer to postpone the trip. In the meantime, why don't we organise an indoor activity, such as visiting a museum or watching a film? We could also use the extra time to plan another journey. We can put off the trip, sort out the bookings and get together indoors. It's frustrating when plans change, but sometimes an unexpected alternative can be enjoyable, too.",
     "featured": false,
@@ -1996,7 +2031,8 @@ body.dark .prompt-flag,body.dark .model-intro strong{color:#9ae1d0}
     "title": "Losing something while travelling",
     "vi": "Mất đồ khi đi du lịch",
     "paragraph": "Losing something important during a trip can be frightening, but I'd try to stay calm and act quickly. First, I'd check my bag and think carefully about where I last used the item. Then I'd contact places I'd recently visited, such as restaurants or hotels. If I lost my phone, I'd try to locate or secure it using the relevant service. For a missing passport, I'd contact the authorities if necessary and seek assistance from my embassy or consulate. Before travelling, it's useful to keep copies of important documents and emergency contact details somewhere safe. Look around carefully, call up the places you visited and report the loss. Good preparation makes a stressful problem easier to handle.",
-    "featured": false,    "note": "",
+    "featured": false,
+    "note": "",
     "words": 117,
     "priority": "Mở rộng",
     "promptIntro": "My friend lost something important while travelling alone.",
@@ -2959,8 +2995,7 @@ body.dark .prompt-flag,body.dark .model-intro strong{color:#9ae1d0}
         "exp": "**Since + clause** = bởi vì; **suggest + V-ing** = gợi ý làm gì; **pack + items** = xếp đồ mang đi.",
         "grammar": "**can be** khả năng thời tiết; **I’d suggest = I would suggest** lời đề nghị lịch sự; **packing** V-ing sau suggest.",
         "error": "Tránh *suggest you to pack*; dùng **I’d suggest packing** hoặc **I suggest that you pack**."
-      },
-      {
+      },      {
         "tr": "Nếu bạn đến vào mùa mưa, nhớ mang cả áo mưa hoặc ô.",
         "idea": "Nêu điều kiện để không phải cố khẳng định thời tiết luôn mưa.",
         "exp": "**If + S + be + V-ing, V nguyên mẫu (mệnh lệnh)**; **during the rainy season**.",
@@ -2995,7 +3030,8 @@ body.dark .prompt-flag,body.dark .model-intro strong{color:#9ae1d0}
     ],
     "booster": "We can head out early, look around the markets and cool off at the beach.",
     "translations": [
-      "Biết gì không?",      "Mình rất vui vì bạn định đến Đà Nẵng thăm mình!",
+      "Biết gì không?",
+      "Mình rất vui vì bạn định đến Đà Nẵng thăm mình!",
       "Đây là thành phố biển sôi động với những bãi biển đẹp, nhất là Mỹ Khê, nơi ta có thể đi dạo ngắm hoàng hôn.",
       "Ta còn có thể thăm cầu Rồng, khám phá Ngũ Hành Sơn và ăn mì Quảng.",
       "Vì thời tiết có thể nóng nắng, hãy mang quần áo mỏng, giày đi bộ thoải mái, kem chống nắng và mũ.",
@@ -3883,8 +3919,23 @@ body.dark .prompt-flag,body.dark .model-intro strong{color:#9ae1d0}
 'use strict';
 const TOPICS=JSON.parse(document.getElementById('allTopics').textContent);document.getElementById('nTopics').textContent=TOPICS.length+' chủ đề';
 const $=id=>document.getElementById(id);
-const save=(key,val)=>{try{localStorage.setItem('b11studio_'+key,JSON.stringify(val))}catch(e){}};
-const load=(key,def)=>{try{let v=JSON.parse(localStorage.getItem('b11studio_'+key));return v??def}catch(e){return def}};
+
+const NHEO_PROFILE_LIST_KEY='nheobi.wordgarden.profiles.v1';
+const NHEO_ACTIVE_PROFILE_KEY='nheobi.wordgarden.active.v1';
+function nheoProfiles(){
+  let arr=[];
+  try {arr=JSON.parse(localStorage.getItem(NHEO_PROFILE_LIST_KEY))||[];}catch(e){}
+  if(!Array.isArray(arr)||!arr.length)arr=[{id:'legacy',name:'Người học đầu tiên'}];
+  if(!arr.some(p=>p.id==='legacy'))arr.unshift({id:'legacy',name:'Người học đầu tiên'});
+  return arr.filter(x=>x&&typeof x.id==='string'&&typeof x.name==='string');
+}
+const nheoSavedActive=(()=>{try{return localStorage.getItem(NHEO_ACTIVE_PROFILE_KEY)}catch(e){return null}})();
+const nheoActiveProfileId=nheoProfiles().some(x=>x.id===nheoSavedActive)?nheoSavedActive:'legacy';
+const nheoPrefix=nheoActiveProfileId==='legacy'?'b11studio_':'b11studio_profile_'+nheoActiveProfileId+'_';
+const nheoKey=key=>nheoPrefix+key;
+const nheoOwnedKey=k=>nheoActiveProfileId==='legacy'?(k.startsWith('b11studio_')&&!k.startsWith('b11studio_profile_')):k.startsWith(nheoPrefix);
+const save=(key,val)=>{try{localStorage.setItem(nheoKey(key),JSON.stringify(val))}catch(e){}};
+const load=(key,def)=>{try{let v=JSON.parse(localStorage.getItem(nheoKey(key)));return v??def}catch(e){return def}};
 let state={id:load('current',82),cat:'Tất cả',search:'',selected:0,dark:load('dark',false),favs:load('favs',[]),done:load('done',[]),hidden:{gram:false,expr:false,pv:false,vocab:false},edits:load('edits',{}),hideEnglish:false,hideVietnamese:false};
 if(!TOPICS.some(t=>t.id===state.id))state.id=82;
 if(state.dark)document.body.classList.add('dark');
@@ -3943,8 +3994,7 @@ const EXPRS=[
  ['even if','Ngay cả nếu','Even if + condition, result','Phân biệt even if (giả định) và even though (sự thật).'],
  ['even when','Ngay cả khi','Even when + S + V','Không dùng even when + V đơn lẻ nếu thiếu chủ ngữ cần thiết.'],
  ['because','Bởi vì','Clause + because + clause','Because + mệnh đề (S + V), because of + danh từ/V-ing.'],
- ['since','Vì / kể từ khi','Since + clause (nguyên nhân hoặc thời gian)','Xem ngữ cảnh: since có thể nghĩa vì hoặc kể từ.'],
- ['so that','Để mà','S + V + so that + S + can/could + V','Không nhầm so that với so + adjective + that.'],
+ ['since','Vì / kể từ khi','Since + clause (nguyên nhân hoặc thời gian)','Xem ngữ cảnh: since có thể nghĩa vì hoặc kể từ.'], ['so that','Để mà','S + V + so that + S + can/could + V','Không nhầm so that với so + adjective + that.'],
  ['instead of','Thay vì','instead of + noun/V-ing','Không dùng instead of + V nguyên mẫu.'],
  ['rather than','Thay vì / hơn là','rather than + noun/V-ing/bare V (tùy cấu trúc)','Giữ hai vế song song.'],
  ['as long as','Miễn là','as long as + S + V','Không thêm will một cách máy móc vào mệnh đề điều kiện.'],
@@ -3994,7 +4044,8 @@ const EXPRS=[
  ["keep going", "tiếp tục cố gắng", "keep + V-ing", "Đây là cấu trúc keep + V-ing, không phải phrasal verb."],
  ["get used to", "dần quen với", "get used to + noun/V-ing", "To là giới từ, nên dùng V-ing; không phải phrasal verb."],
  ["take care of", "chăm sóc", "take care of + person/thing", "Cụm động từ cố định; không phải phrasal verb hai thành phần điển hình."]
-];const PVS=[
+];
+const PVS=[
  ['look up to','ngưỡng mộ','look up to + someone','Không nhầm look up = tra cứu.'],
  ['look forward to','mong chờ','look forward to + noun/V-ing','To là giới từ: seeing, không phải see.'],
  ['keep up with','theo kịp','keep up with + noun','Không bỏ with.'],
@@ -4475,13 +4526,38 @@ function renderSavedNotes(){const termHtml=savedTerms.slice(0,500).map(t=>'<div 
  const grammarHtml=savedGrammar.map(id=>GRAMMAR_LIBRARY.find(g=>g.id===id)).filter(Boolean).map(g=>'<div class="saved-item"><div><strong>'+escapeHtml(g.title)+'</strong><small>'+escapeHtml(g.formula)+'</small></div><button class="save-minibtn" data-save-grammar="'+g.id+'">Bỏ</button></div>').join('')||'<p class="muted small">Chưa lưu ngữ pháp.</p>';
  $('savedWords').innerHTML=termHtml;$('savedGrammar').innerHTML=grammarHtml;$('savedTotals').textContent=savedTerms.length+' từ/cụm + '+savedGrammar.length+' công thức đã lưu';renderFlash();}
 $('flashReveal').onclick=()=>{flashReveal=!flashReveal;renderFlash()};$('flashPrev').onclick=()=>{flashIndex--;flashReveal=false;renderFlash()};$('flashNext').onclick=()=>{flashIndex++;flashReveal=false;renderFlash()};
-function exportStudyData(){const keys=[];try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('b11studio_'))keys.push(k)}}catch(e){}
- const obj={format:'b11-email-studio-v3',exportedAt:new Date().toISOString(),values:{}};
- for(const k of keys){try{obj.values[k]=localStorage.getItem(k)}catch(e){}}
- const blob=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='B11_Email_Studio_Sao_luu.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+function exportStudyData(){
+ const values={};
+ try{for(let i=0;i<localStorage.length;i++){
+  const k=localStorage.key(i);
+  if(k&&nheoOwnedKey(k))values[k.slice(nheoPrefix.length)]=localStorage.getItem(k);
+ }}catch(e){}
+ const obj={format:'nheobi-word-garden-v4',exportedAt:new Date().toISOString(),profileName:nheoProfiles().find(p=>p.id===nheoActiveProfileId)?.name||'Người học',values};
+ const blob=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');
+ a.href=url;a.download='NheoBi_SaoLuu_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);
 }
 $('exportData').onclick=exportStudyData;
-$('importData').onchange=async e=>{const file=e.target.files&&e.target.files[0];if(!file)return;try{const obj=JSON.parse(await file.text());if(obj.format!=='b11-email-studio-v3'||!obj.values||typeof obj.values!=='object')throw new Error('Định dạng không tương thích.');if(!confirm('Nhập dữ liệu có thể thay thế tiến độ và ghi chú trên thiết bị này. Tiếp tục?'))return;for(const [key,val] of Object.entries(obj.values)){if(key.startsWith('b11studio_')&&typeof val==='string')localStorage.setItem(key,val)}alert('Đã nhập sao lưu. Web sẽ tải lại để hiển thị tiến độ.');location.reload();}catch(err){alert('Không đọc được sao lưu: '+err.message)}e.target.value='';};
+$('importData').onchange=async e=>{
+ const file=e.target.files&&e.target.files[0];if(!file)return;
+ try{
+  const obj=JSON.parse(await file.text());
+  if(!obj.values||typeof obj.values!=='object'||!['nheobi-word-garden-v4','b11-email-studio-v3'].includes(obj.format))throw new Error('Định dạng sao lưu không tương thích.');
+  if(!confirm('Nhập dữ liệu vào hồ sơ hiện tại, có thể thay thế tiến độ cũ. Tiếp tục?'))return;
+  let imported=0;
+  for(const [key,val] of Object.entries(obj.values)){
+   if(typeof val!=='string')continue;
+   let suffix=key;
+   if(obj.format==='b11-email-studio-v3'){
+    if(!key.startsWith('b11studio_')||key.startsWith('b11studio_profile_'))continue;
+    suffix=key.slice('b11studio_'.length);
+   }
+   if(!/^[a-zA-Z0-9_:\-]{1,130}$/.test(suffix))continue;
+   localStorage.setItem(nheoKey(suffix),val);imported++;
+  }
+  alert('Đã nhập '+imported+' mục vào hồ sơ hiện tại. Web sẽ tải lại để hiển thị.');location.reload();
+ }catch(err){alert('Không nhập được sao lưu: '+err.message)}
+ e.target.value='';
+};
 
 // ================ Full sentence drills ================
 let trainSentence='',trainTokens=[],trainChosen=[],trainMode='order';
@@ -4525,5 +4601,140 @@ document.addEventListener('click',e=>{
  const undo=e.target.closest('[data-token-undo]');if(undo){trainChosen.splice(Number(undo.dataset.tokenUndo),1);renderTokenTrain();return;}
 });
 renderDictionary();renderGrammarLibrary();renderSavedNotes();setTrainingMode('order');renderLesson();renderAnalysis();
+
+</script>
+<div id="nheoProfileModal" class="nheo-backdrop" hidden role="presentation">
+  <section class="nheo-dialog" role="dialog" aria-modal="true" aria-labelledby="nheoProfileTitle">
+    <button id="nheoProfileClose" class="nheo-modal-close" type="button" aria-label="Đóng">×</button>
+    <div class="nheo-modal-tag">🌷 NHEO BÍ’S WORD GARDEN</div>
+    <h2 id="nheoProfileTitle">Ai đang học hôm nay?</h2>
+    <p>Chọn đúng hồ sơ để mỗi người có từ đã lưu, bài đã học và bản nháp riêng trên trình duyệt này.</p>
+    <div id="nheoProfileList"></div>
+    <label for="nheoProfileInput" style="font-weight:800;font-size:.86rem;display:block;margin-top:16px">Tạo hồ sơ mới trên thiết bị</label>
+    <div class="nheo-profile-create"><input id="nheoProfileInput" autocomplete="off" maxlength="36" placeholder="Ví dụ: Nheo Bí, Linh, Minh..."/><button id="nheoProfileCreate" class="nheo-create-btn" type="button">＋ Thêm người học</button></div>
+    <div id="nheoProfileError" class="nheo-error" aria-live="polite"></div>
+    <div class="nheo-profile-foot">🔒 Đây không phải tài khoản đăng nhập. Người dùng chung trình duyệt có thể chuyển xem hồ sơ khác. Muốn mang tiến độ sang máy khác, vào <b>Sổ lưu → Xuất sao lưu</b>.</div>
+  </section>
+</div>
+<div id="nheoGuideModal" class="nheo-backdrop" hidden role="presentation">
+  <section class="nheo-dialog" role="dialog" aria-modal="true" aria-labelledby="nheoGuideTitle">
+    <div class="nheo-modal-tag">HƯỚNG DẪN CHO NGƯỜI MỚI · <span id="nheoGuideProgress">1 / 6</span></div>
+    <div class="nheo-guide-hero" id="nheoGuideIcon">🌷</div>
+    <h2 id="nheoGuideTitle">Chào mừng đến khu vườn!</h2>
+    <p id="nheoGuideText"></p>
+    <div class="nheo-guide-hint">💡 <span id="nheoGuideTip"></span></div>
+    <div class="nheo-guide-controls"><button id="nheoGuidePrevious" class="nheo-secondary-btn" type="button">← Trước</button><span id="nheoGuideDots" style="white-space:nowrap"></span><button id="nheoGuideNext" type="button">Tiếp →</button></div>
+    <button id="nheoGuideSkip" type="button" style="display:block;margin:14px auto 0;border:none;background:none;color:#648476;text-decoration:underline">Bỏ qua hướng dẫn</button>
+  </section>
+</div>
+
+<script>
+/* Nheo Bí’s Word Garden: first-visit guide, local learner profiles, global page-open counter. */
+(function () {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const profileName = id => (nheoProfiles().find(p => p.id === id) || {name:'Hồ sơ của em'}).name;
+  const profileButton = byId('nheoProfileButton');
+  const profileModal = byId('nheoProfileModal');
+  const guideModal = byId('nheoGuideModal');
+  let guideStep = 0;
+  let countAttempted = false;
+  const guidePages = [
+    {icon:'🌷',title:'Chào mừng đến khu vườn ngôn từ!',desc:'Đây là Nheo Bí’s Word Garden — English Writing Corner B1.1. Em có thể học theo 107 tình huống email, có bản dịch từng câu và luyện tập ngoại tuyến.',tip:'Chạm Tiếp để xem cách dùng; em cũng có thể mở lại hướng dẫn bằng nút “❔ Hướng dẫn” trên cùng.'},
+    {icon:'✉️',title:'1. Chọn bài và đọc đề mồi',desc:'Ở “Thư viện bài học”, chọn chủ đề hoặc tìm theo từ khóa. Đọc email đề mồi và đánh dấu đủ ba ý cần trả lời trước khi nhìn văn mẫu.',tip:'Đoạn văn mẫu khoảng 100 từ là ngân hàng ý. Khi thi, em cần viết email 140–190 từ và trả lời đúng yêu cầu của đề.'},
+    {icon:'🔍',title:'2. Chạm từng câu để hiểu',desc:'Trong đoạn văn tiếng Anh, chạm một câu bất kỳ. Phía dưới sẽ có nghĩa tiếng Việt, phân tích thì, expressions, idioms, phrasal verbs, trường từ vựng và các lỗi dễ gặp.',tip:'Màu highlight giúp nhận biết cấu trúc. Em không cần thuộc cả đoạn ngay; hãy hiểu một câu rồi tự nói lại.'},
+    {icon:'📚',title:'3. Tra từ và học ngữ pháp khi mất mạng',desc:'Mở “Tra từ offline” để nhập từ hoặc cụm. Vào “Ngữ pháp” để tìm liên từ, mệnh đề quan hệ, các thì, câu điều kiện và lưu công thức cần nhớ.',tip:'Từ điển ngoại tuyến có giới hạn từ; từ chưa có sẽ được báo rõ và có ô để em tự thêm.'},
+    {icon:'🧩',title:'4. Luyện cả câu và viết email',desc:'Sau khi chọn câu, vào “Ghép & viết câu” để xếp từ đúng thứ tự, tự viết lại nguyên câu hoặc đổi chi tiết theo cấu trúc. Cuối trang có khung soạn email đếm số từ.',tip:'Học xong một cấu trúc nên tự đặt ít nhất một câu mới. Đừng chỉ luyện điền một từ.'},
+    {icon:'👤',title:'5. Tiến độ, hồ sơ và sao lưu',desc:'Nhấn nút hồ sơ ở trên cùng để thêm người học trên cùng một thiết bị. Từ vựng, công thức, bài đã học và bản nháp được tách riêng theo hồ sơ. Em có thể xuất bản sao lưu ở mục “Sổ lưu”.',tip:'Hồ sơ chỉ lưu trên trình duyệt này, không phải tài khoản đăng nhập. Chuyển điện thoại/trình duyệt cần nhập bản sao lưu. Bộ đếm tổng lượt mở cần Internet và không đếm số người duy nhất.'}
+  ];
+  const escape = s => String(s).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  function openDialog(el){el.hidden=false;document.body.classList.add('nheo-dialog-open');}
+  function closeDialog(el){el.hidden=true;if(profileModal.hidden&&guideModal.hidden)document.body.classList.remove('nheo-dialog-open');}
+  function showProfilePicker(){
+    const profiles=nheoProfiles();
+    byId('nheoProfileList').innerHTML=profiles.map((p)=>'<button type="button" class="nheo-profile-choice" data-nheo-profile="'+escape(p.id)+'"><span>👤 <strong>'+escape(p.name)+'</strong>'+(p.id===nheoActiveProfileId?'<small>Hồ sơ đang dùng</small>':'')+'</span><span>Chọn →</span></button>').join('');
+    byId('nheoProfileInput').value='';
+    byId('nheoProfileError').textContent='';
+    openDialog(profileModal);
+  }
+  function chooseProfile(id){
+    if(!nheoProfiles().some(p=>p.id===id))return;
+    if(id!==nheoActiveProfileId){
+      try{localStorage.setItem(NHEO_ACTIVE_PROFILE_KEY,id);sessionStorage.setItem('nheobi_just_chosen','yes')}catch(e){}
+      location.reload();return;
+    }
+    closeDialog(profileModal);
+    startGuideIfNeeded();
+  }
+  function addProfile(){
+    const name=byId('nheoProfileInput').value.trim().replace(/\s+/g,' ');
+    if(name.length<1||name.length>36){byId('nheoProfileError').textContent='Nhập tên hồ sơ từ 1–36 ký tự.';return;}
+    const profiles=nheoProfiles();
+    if(profiles.some(p=>p.name.toLocaleLowerCase('vi')===name.toLocaleLowerCase('vi'))){byId('nheoProfileError').textContent='Tên này đã được sử dụng trên thiết bị. Hãy chọn tên khác.';return;}
+    const id='u'+Date.now().toString(36)+Math.random().toString(36).slice(2,9);
+    profiles.push({id,name});
+    try{localStorage.setItem(NHEO_PROFILE_LIST_KEY,JSON.stringify(profiles));localStorage.setItem(NHEO_ACTIVE_PROFILE_KEY,id);sessionStorage.setItem('nheobi_just_chosen','yes')}catch(e){byId('nheoProfileError').textContent='Trình duyệt không cho lưu hồ sơ. Hãy kiểm tra chế độ duyệt riêng tư.';return;}
+    location.reload();
+  }
+  function renderGuide(){
+    const page=guidePages[guideStep];
+    byId('nheoGuideProgress').textContent=(guideStep+1)+' / '+guidePages.length;
+    byId('nheoGuideIcon').textContent=page.icon;
+    byId('nheoGuideTitle').textContent=page.title;
+    byId('nheoGuideText').textContent=page.desc;
+    byId('nheoGuideTip').textContent=page.tip;
+    byId('nheoGuidePrevious').disabled=guideStep===0;
+    byId('nheoGuideNext').textContent=guideStep===guidePages.length-1?'Bắt đầu học 🌷':'Tiếp →';
+    byId('nheoGuideDots').innerHTML=guidePages.map((p,i)=>'<span class="nheo-guide-dot '+(i===guideStep?'active':'')+'"></span>').join('');
+  }
+  function openGuide(){guideStep=0;renderGuide();openDialog(guideModal);}
+  function finishGuide(){save('guide_seen_v4',true);closeDialog(guideModal);}
+  function startGuideIfNeeded(){if(!load('guide_seen_v4',false))openGuide();}
+  profileButton.textContent='👤 '+profileName(nheoActiveProfileId)+' ▾';
+  profileButton.addEventListener('click',showProfilePicker);
+  byId('nheoGuideButton').addEventListener('click',openGuide);
+  byId('nheoProfileClose').addEventListener('click',()=>{closeDialog(profileModal);startGuideIfNeeded();});
+  byId('nheoProfileCreate').addEventListener('click',addProfile);
+  byId('nheoProfileInput').addEventListener('keydown',e=>{if(e.key==='Enter')addProfile();});
+  byId('nheoProfileList').addEventListener('click',e=>{let item=e.target.closest('[data-nheo-profile]');if(item)chooseProfile(item.dataset.nheoProfile);});
+  byId('nheoGuidePrevious').addEventListener('click',()=>{guideStep=Math.max(0,guideStep-1);renderGuide();});
+  byId('nheoGuideNext').addEventListener('click',()=>{if(guideStep===guidePages.length-1)finishGuide();else{guideStep++;renderGuide();}});
+  byId('nheoGuideSkip').addEventListener('click',finishGuide);
+  document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(!guideModal.hidden)finishGuide();else if(!profileModal.hidden)closeDialog(profileModal);});
+  // Show profile selector on each new site entry when multiple people share a browser.
+  let justChosen=false;
+  try{justChosen=sessionStorage.getItem('nheobi_just_chosen')==='yes';sessionStorage.removeItem('nheobi_just_chosen');}catch(e){}
+  if(nheoProfiles().length>1&&!justChosen){showProfilePicker()}else startGuideIfNeeded();
+
+  /* One successful online page load = one counter hit, including a fresh reload.
+     Navigating between lessons without page reload does not create another hit.
+     Third-party endpoint is public; do not pass profile names or study data. */
+  const hitDisplay=byId('nheoGlobalVisits');
+  const statusDisplay=byId('nheoCounterStatus');
+  const API='https://countapi.mileshilliard.com/api/v1/hit/';
+  const KEY='nheobi_word_garden_global_visits_20261105_e174bd9a';
+  const isPublishedSite=location.hostname==='baonhicaonguyen-netizen.github.io' && location.pathname.toLowerCase().startsWith('/nheobi-word-garden/');
+  async function countOpening(){
+    if(countAttempted)return;
+    countAttempted=true;
+    if(!isPublishedSite){hitDisplay.textContent='—';statusDisplay.textContent='Chỉ ghi nhận trên website công khai';return;}
+    if(navigator.onLine===false){hitDisplay.textContent='—';statusDisplay.textContent='Đang ngoại tuyến – chưa cộng lượt';return;}
+    const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),8500);
+    try{
+      const response=await fetch(API+KEY,{cache:'no-store',mode:'cors',credentials:'omit',signal:controller.signal});
+      if(!response.ok)throw new Error('Counter HTTP '+response.status);
+      const data=await response.json();
+      const number=Number(data.value);
+      if(!Number.isSafeInteger(number)||number<0)throw new Error('Invalid counter value');
+      hitDisplay.textContent=new Intl.NumberFormat('vi-VN').format(number);
+      statusDisplay.textContent='Tính mỗi lần mở trang có mạng';
+    }catch(err){
+      hitDisplay.textContent='—';
+      statusDisplay.textContent='Chưa kết nối được bộ đếm';
+      console.warn('[Word Garden] Counter unavailable:',err.message);
+    }finally{clearTimeout(timeout);}
+  }
+  countOpening();
+})();
 
 </script></body></html>
