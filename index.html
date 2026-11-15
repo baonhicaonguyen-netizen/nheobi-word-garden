@@ -172,6 +172,150 @@ body.dark .prompt-flag,body.dark .model-intro strong{color:#9ae1d0}
 .dark .nheo-counter{background:#3d3b27;color:#e6dcaa;border-color:#665b42}
 @media(max-width:690px){.nheo-actions{gap:4px;margin-left:auto}.nheo-actions .mini{padding:7px;font-size:.72rem}.nheo-profile-button{max-width:118px}.nheo-compact-label{display:none}.nheo-dialog{padding:23px 17px}.nheo-dialog h2{font-size:1.34rem}.nheo-counter{font-size:.76rem;padding:6px 8px}.nheo-profile-create{flex-direction:column}}
 
+</style><style>
+/* Nheo Bí's Word Garden: 3 independent, learner-profile-aware themes */
+body[data-theme="day"]{
+ --bg:#f6faf7;--sheet:#ffffff;--text:#20352f;--sub:#536c64;--line:#d4e7dd;
+ --teal:#15765e;--teall:#e5f5ec;--coral:#cb6f5b;--warm:#fff1d9;
+ --violet:#69579f;--violetl:#f0ebfc;--blue:#236f9d;--bluel:#eaf5fa;
+ --shadow:0 9px 24px rgba(35,82,69,.07);
+}
+body[data-theme="day"] header{background:rgba(251,254,252,.96)}
+body[data-theme="day"] .hero{background:linear-gradient(110deg,#e9f7ef,#f7f8ed 70%,#e1f5ee);border-color:#d4e5dc}
+body[data-theme="day"] .hero p{color:#48665c}
+body[data-theme="day"] .hero b{color:#145a4d}
+
+/* The existing .dark class provides the legacy component-specific dark overrides. */
+body[data-theme="night"]{
+ --bg:#111b27;--sheet:#192938;--text:#ebf5f4;--sub:#b4c7cf;--line:#405665;
+ --teal:#89d9db;--teall:#254454;--coral:#ed9ba2;--warm:#383047;
+ --violet:#c9b8ff;--violetl:#352e55;--blue:#8cd6ff;--bluel:#203d56;
+ --shadow:0 10px 32px rgba(1,8,18,.34);
+}
+body[data-theme="night"] header{background:rgba(17,27,39,.95)}
+body[data-theme="night"] .hero{background:radial-gradient(circle at 83% 22%,#48517a 0%,transparent 38%),linear-gradient(125deg,#1d354a,#26263e);border-color:#475674}
+body[data-theme="night"] .hero p{color:#deebed}body[data-theme="night"] .hero b{color:#adeae4}
+body[data-theme="night"] .brandicon{background:linear-gradient(135deg,#4f87a2,#8e86ce)}
+body[data-theme="night"] .stat{background:#253c51;color:#e2f5f8;border-color:#47617b}
+body[data-theme="night"] .nheo-counter{background:#302e43;border-color:#54526d;color:#ede6ff}
+body[data-theme="night"] .nheo-counter small{color:#d2c8e7}
+body[data-theme="night"] .nheo-dialog{background:#1b2e3a;color:#ecf8fa;border:1px solid #526c7a}
+body[data-theme="night"] .nheo-modal-tag{color:#a5e7e4}
+body[data-theme="night"] .nheo-guide-hint{background:#304557;color:#ecf9fa}
+body[data-theme="night"] :is(.library-input,.compare-answer,.nheo-dialog input,.nheo-dialog select){background:#223644;color:#f0fcfa;border-color:#4b6272}
+body[data-theme="night"] .mini:hover{background:#2f5161;color:#f3ffff}
+body[data-theme="night"] ::selection{background:#7c91bb;color:#0d1726}
+
+/* Iridescent Dream Garden: pale-blue water, glass tulips, cherry petals and pearlescent haze. */
+body[data-theme="dream"]{
+ --bg:#e9f3ff;--sheet:rgba(255,255,255,.87);--text:#453c63;--sub:#615a7e;
+ --line:rgba(155,160,205,.34);--teal:#7660a0;--teall:#eee1fb;
+ --coral:#c56294;--warm:#fff0ec;--violet:#8453ab;--violetl:#f5e7fc;
+ --blue:#3c7196;--bluel:#e2f4fc;--shadow:0 12px 34px rgba(112,109,168,.15);
+ background:linear-gradient(174deg,#c7e4ff 0%,#e9d9f8 34%,#ffe5e9 61%,#d6f3ea 100%);
+ background-attachment:fixed;
+}
+body[data-theme="dream"] header{background:rgba(249,246,255,.75);border-bottom-color:#ffffff9c;box-shadow:0 6px 25px #8381b016}
+body[data-theme="dream"] .brandicon{background:linear-gradient(140deg,#e598c6,#9aafe7,#9ed7ca);box-shadow:0 3px 14px #c18bb559}
+body[data-theme="dream"] .brandname{background:linear-gradient(100deg,#885b9e,#b56fa0,#618cba);background-clip:text;-webkit-background-clip:text;color:transparent}
+body[data-theme="dream"] .eyebrow{color:#8062a6}
+body[data-theme="dream"] .hero{
+ background:radial-gradient(circle at 85% 20%,rgba(255,255,255,.83),transparent 23%),linear-gradient(117deg,rgba(252,238,254,.95) 0%,rgba(224,235,255,.8) 53%,rgba(192,240,237,.7) 100%);
+ border:1px solid #ffffffd4;box-shadow:0 18px 42px #987aaa30;min-height:262px;
+}
+body[data-theme="dream"] .hero h1{color:#67517e;text-shadow:0 2px 12px #fff8}
+body[data-theme="dream"] .hero h1 b{background:linear-gradient(100deg,#a25b9c,#776db4,#568eaa);background-clip:text;-webkit-background-clip:text;color:transparent}
+body[data-theme="dream"] .hero p{color:#5e5980}
+body[data-theme="dream"] .hero-graphic{background:transparent;position:relative;isolation:isolate}
+body[data-theme="dream"] .hero-graphic:after{content:"";position:absolute;inset:6%;z-index:-1;border-radius:50%;background:radial-gradient(circle,#fff9 0%,#b8d8ff44 44%,transparent 75%);filter:blur(12px)}
+body[data-theme="dream"] .panel,body[data-theme="dream"] .nheo-dialog{
+ background:rgba(255,255,255,.88);border:1px solid rgba(255,255,255,.9);
+ box-shadow:0 12px 32px rgba(117,101,152,.13),inset 0 1px rgba(255,255,255,.8);
+}
+body[data-theme="dream"] .panel{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+body[data-theme="dream"] .nheo-dialog{background:rgba(255,250,255,.98);color:#51446c}
+body[data-theme="dream"] .nheo-modal-tag{color:#9363aa}
+body[data-theme="dream"] .nheo-guide-hint{background:#f4e9fa;color:#6b527e}
+body[data-theme="dream"] :is(.mini,.action.primary,.chip.on,.save-minibtn){transition:background .2s ease,box-shadow .2s ease,transform .2s ease}
+body[data-theme="dream"] .action.primary,body[data-theme="dream"] .chip.on{background:linear-gradient(110deg,#966cc1,#ac80ca,#72abb8);color:#fff;border-color:#a587cc}
+body[data-theme="dream"] .mini:hover,body[data-theme="dream"] .action.primary:hover{transform:translateY(-1px);box-shadow:0 5px 20px rgba(145,108,182,.24)}
+body[data-theme="dream"] .stat{background:rgba(255,255,255,.73);color:#72578a;border-color:#dfd2f3}
+body[data-theme="dream"] .nheo-counter{background:#fcf0ff;color:#805b88;border-color:#e3ccee}
+body[data-theme="dream"] .nheo-counter small{color:#916e96}
+body[data-theme="dream"] .topic.active{background:#f4e9ff;border-color:#d9c7f4}
+body[data-theme="dream"] .topic.active .topic-num{background:#976cc1;color:white}
+body[data-theme="dream"] .topic:hover{background:#faf0fd}
+body[data-theme="dream"] .sent.sel{background:#f0e5fd;border-color:#d8b8ef;color:#573a77}
+body[data-theme="dream"] :is(.search,.library-input,.compare-answer,.plainbtn,.quiztext,.analysis-quote){background:rgba(255,255,255,.86);border-color:#dcd1ea;color:#4c406b}
+body[data-theme="dream"] :is(.prompt-card,.vn-translation,.unit1-phrases,.exam-criteria){background:#f5efff;border-color:#e2d2f0}
+body[data-theme="dream"] .prompt-email,body[data-theme="dream"] .prompt-envelope{background:#fffafef0}
+body[data-theme="dream"] :is(.g-card,.dictionary-entry,.wordpill){background:rgba(255,255,255,.94);border-color:#e4d7eb}
+body[data-theme="dream"] .g-pitfall{background:#fff1ee;color:#a45672}
+body[data-theme="dream"] .flash-card{background:linear-gradient(130deg,#f9ecff,#e9f9f8,#fff1f6)}
+body[data-theme="dream"] .hl.pv{background:#d3f4e4;color:#235e52}
+body[data-theme="dream"] .hl.idiom{background:#ffdaef;color:#84476f}
+body[data-theme="dream"] .hl.expr{background:#e5dbff;color:#674b93}
+body[data-theme="dream"] .hl.vocab{background:#fff1bd;color:#715734}
+body[data-theme="dream"] .hl.gram{background:#dbeaff;color:#4c5a83}
+body[data-theme="dream"] :focus-visible{outline-color:#a86bc8}
+
+/* Only the Dream Garden gets atmospheric decorations. Never cover reading content. */
+.nheo-dream-atmosphere{display:none;pointer-events:none;position:fixed;inset:0;z-index:0;overflow:hidden}
+body[data-theme="dream"] .nheo-dream-atmosphere{display:block}
+body[data-theme="dream"] header,body[data-theme="dream"] > .wrap,body[data-theme="dream"] .nheo-backdrop,body[data-theme="dream"] .nheo-theme-overlay{position:relative;z-index:1}
+body[data-theme="dream"] header{position:sticky;z-index:25}
+body[data-theme="dream"] .nheo-backdrop{position:fixed;z-index:2000}
+.nheo-dream-glow{position:absolute;border-radius:50%;filter:blur(50px);opacity:.5}
+.nheo-dream-glow.one{width:360px;height:360px;top:5%;right:-90px;background:#a3d4ff}
+.nheo-dream-glow.two{width:340px;height:420px;top:44%;left:-170px;background:#ffd2f3}
+.nheo-dream-glow.three{width:330px;height:370px;bottom:-160px;right:14%;background:#a9f0e2}
+.nheo-dream-bubble{position:absolute;display:block;width:var(--bubble-size);height:var(--bubble-size);left:var(--bubble-x);top:var(--bubble-y);border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff 2%,#fffb 12%,#e8c7ff66 34%,#a8e7f655 69%,#ffffff20 100%);border:1px solid #fff8;box-shadow:inset -3px -4px 8px #bfbbdf40,0 2px 12px #fff5;opacity:.6;animation:nheo-bubble-rise var(--bubble-duration) ease-in-out infinite alternate}
+.nheo-dream-petal{position:absolute;left:var(--petal-x);top:var(--petal-y);width:var(--petal-size);height:calc(var(--petal-size)*1.65);border-radius:80% 10% 80% 10%;background:linear-gradient(137deg,#ffebf7,#f6afd9 55%,#b8c7fa);border:1px solid #fff9;box-shadow:0 2px 8px #ddabd74a;transform:rotate(var(--petal-angle));opacity:.62;animation:nheo-petal-float var(--petal-duration) ease-in-out infinite alternate}
+@keyframes nheo-bubble-rise{from{transform:translate3d(0,8px,0) scale(.95)}to{transform:translate3d(10px,-36px,0) scale(1.12)}}
+@keyframes nheo-petal-float{from{transform:translate3d(0,0,0) rotate(var(--petal-angle))}to{transform:translate3d(14px,40px,0) rotate(calc(var(--petal-angle) + 55deg))}}
+body[data-theme="dream"][data-effects="off"] .nheo-dream-bubble,body[data-theme="dream"][data-effects="off"] .nheo-dream-petal{animation:none!important}
+body[data-theme="dream"] .garden-scene{position:absolute;right:1%;bottom:0;pointer-events:none;width:min(43%,370px);height:100%;z-index:0;overflow:visible}
+body[data-theme="dream"] .garden-scene svg{width:100%;height:100%;filter:drop-shadow(0 10px 22px #ad88b73a)}
+body[data-theme="dream"] .hero-text{z-index:2;max-width:73%}
+body[data-theme="dream"] .hero-graphic{opacity:.15}
+
+/* Theme picker: readable and touch-friendly in all themes */
+.nheo-theme-overlay[hidden]{display:none!important}
+.nheo-theme-overlay{position:fixed;z-index:2500;inset:0;padding:18px;background:rgba(26,25,42,.7);display:grid;place-items:center;overflow-y:auto;backdrop-filter:blur(7px)}
+.nheo-theme-dialog{width:min(760px,100%);max-height:min(92vh,870px);overflow:auto;background:#fffefa;color:#26383c;border-radius:24px;padding:clamp(16px,4vw,30px);box-shadow:0 23px 70px #0005}
+.nheo-theme-header{display:flex;justify-content:space-between;align-items:start;gap:15px}
+.nheo-theme-header h2{font-size:clamp(1.18rem,3vw,1.62rem);margin:2px 0 6px}
+.nheo-theme-header p{color:#66747a;margin:0 0 18px;font-size:.87rem}
+.nheo-theme-close{border-radius:12px;border:1px solid #dfe5e5;background:#f9fbfb;font-size:1.5rem;width:38px;height:38px;flex:0 0 auto}
+.nheo-theme-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.nheo-theme-option{min-width:0;border-radius:16px;background:white;border:2px solid #e5e7ed;padding:8px 8px 14px;display:block;cursor:pointer;color:#23343d;text-align:left}
+.nheo-theme-option[aria-checked="true"]{border-color:#8b6bb4;box-shadow:0 0 0 3px #e8ddfa}
+.nheo-theme-miniature{height:105px;border-radius:12px;margin-bottom:9px;position:relative;overflow:hidden;border:1px solid #ddd9e2}
+.nheo-theme-miniature:before{content:"";position:absolute;left:10%;top:15%;width:57%;height:27%;border-radius:8px;background:#fff8;box-shadow:0 38px 0 -6px #fff9,50px 40px 0 -13px #fff7}
+.nheo-theme-miniature:after{content:"";position:absolute;width:55px;height:55px;border-radius:50%;right:-10px;bottom:-12px;background:radial-gradient(circle at 35% 25%,#fff9,#ffffff33 32%,#b7ceea88 70%)}
+.nheo-theme-miniature.day{background:linear-gradient(145deg,#f0faf3,#d2eade)}
+.nheo-theme-miniature.night{background:radial-gradient(circle at 80% 20%,#6e6c9a,#253445 50%,#15212d)}
+.nheo-theme-miniature.dream{background:radial-gradient(circle at 70% 28%,#fff9,transparent 33%),linear-gradient(145deg,#c4e4ff,#ffcee9,#d1f5f0)}
+.nheo-theme-miniature.dream .mini-flower{position:absolute;bottom:6px;left:23px;z-index:2;font-size:38px;filter:drop-shadow(0 3px 2px #fff)}
+.nheo-theme-option strong{font-size:.95rem;display:block;margin-bottom:3px}
+.nheo-theme-option small{font-size:.74rem;line-height:1.45;color:#617078;display:block}
+.nheo-theme-footer{border-top:1px solid #e8e4ed;margin-top:18px;padding-top:14px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.nheo-theme-effects{display:flex;align-items:center;gap:8px;font-size:.88rem;cursor:pointer;font-weight:650}
+.nheo-theme-effects input{accent-color:#835db0;width:18px;height:18px}
+.nheo-theme-apply{border:0;border-radius:12px;background:linear-gradient(110deg,#8b69b9,#6c9eb6);color:white;font-weight:800;padding:11px 20px}
+.nheo-theme-note{font-size:.77rem;color:#67747c;margin:12px 0 0}
+body[data-theme="night"] .nheo-theme-dialog{background:#1a2b39;color:#e5f2f7;border:1px solid #4d6473}
+body[data-theme="night"] .nheo-theme-header p,body[data-theme="night"] .nheo-theme-note{color:#b4c9d0}
+body[data-theme="night"] .nheo-theme-option{background:#273948;color:#eaf4fa;border-color:#566779}
+body[data-theme="night"] .nheo-theme-option[aria-checked="true"]{border-color:#a9d3ff;box-shadow:0 0 0 2px #a9d3ff66}
+body[data-theme="night"] .nheo-theme-option small{color:#b6cbd7}
+body[data-theme="night"] .nheo-theme-footer{border-color:#45596b}
+body[data-theme="dream"] .nheo-theme-dialog{background:linear-gradient(145deg,#fff9,#fceeff,#edf7ff);border:1px solid white;color:#544468}
+body[data-theme="dream"] .nheo-theme-apply{background:linear-gradient(110deg,#b17cbb,#e5a1ba,#7cbacc)}
+@media(max-width:720px){.nheo-theme-options{grid-template-columns:1fr;gap:9px}.nheo-theme-option{display:grid;grid-template-columns:94px 1fr;grid-template-rows:auto auto;column-gap:12px;align-items:center;padding:8px}.nheo-theme-miniature{grid-row:1 / 3;grid-column:1;height:72px;margin:0}.nheo-theme-option strong{grid-column:2;align-self:end}.nheo-theme-option small{grid-column:2;align-self:start}.nheo-theme-overlay{padding:12px}.nheo-theme-dialog{max-height:94vh}.nheo-theme-footer{align-items:flex-start}.nheo-theme-apply{width:100%}body[data-theme="dream"] .garden-scene{right:-12%;width:56%;opacity:.48}body[data-theme="dream"] .hero-text{max-width:100%;padding-right:20px}body[data-theme="dream"] .hero p{background:rgba(255,255,255,.52);border-radius:12px;padding:7px}}
+@media (prefers-reduced-motion: reduce){body[data-theme="dream"] .nheo-dream-petal,body[data-theme="dream"] .nheo-dream-bubble{animation:none!important}}
+
+
 </style></head><body>
 <header><div class="wrap bar"><div class="brandicon" aria-hidden="true">🌷</div><div><div class="brandname">Nheo Bí’s Word Garden</div><div class="brandsub">English Learning Lab · B1.1</div></div><div class="bar-right nheo-actions"><button class="mini nheo-profile-button" id="nheoProfileButton" type="button" title="Chọn người học">👤 Hồ sơ</button><button class="mini" id="nheoGuideButton" type="button" title="Xem hướng dẫn sử dụng">❔<span class="nheo-compact-label"> Hướng dẫn</span></button><button class="mini" id="darkBtn" title="Chế độ sáng/tối">☾</button><button class="mini" id="resetBtn" title="Làm mới lựa chọn">⌂ Bài đầu</button></div></div></header>
 <div class="wrap"><div class="hero"><div class="hero-text"><div class="eyebrow">NHEO BÍ’S WORD GARDEN · ENGLISH LEARNING LAB · B1.1</div><h1>Khám phá từ vựng.<br><b>Làm chủ tiếng Anh từng ngày.</b></h1><p>Khu vườn tự học tiếng Anh với <b>107 bài theo chủ đề</b>: đọc hiểu và dịch từng câu, tra từ không cần mạng, khám phá idioms &amp; phrasal verbs, học ngữ pháp theo nhóm, <b>lưu kiến thức, luyện ghép câu và tự đặt câu mới</b>. Có góc luyện viết cho ai muốn thực hành thêm.</p><div class="statline"><span class="nheo-counter" title="Mỗi lần mở hoặc tải lại trang online tính một lượt; không phải số người duy nhất">📈 Tổng lượt mở: <strong id="nheoGlobalVisits">—</strong><small id="nheoCounterStatus" aria-live="polite">Đang kiểm tra...</small></span><span class="stat" id="nTopics">107 chủ đề</span><span class="stat">109–122 từ / đoạn</span><span class="stat">Học offline · hồ sơ riêng trên thiết bị</span></div></div><div class="hero-graphic"><svg viewBox="0 0 310 220" fill="none" aria-hidden="true"><circle cx="174" cy="79" r="65" fill="#f8e4a0"/><path d="M0 160C69 111 126 172 181 148C226 128 260 136 310 118V220H0V160Z" fill="#8dd2c1"/><path d="M0 178C65 138 124 189 187 167C235 150 270 155 310 144V220H0V178Z" fill="#3cae9b"/><rect x="100" y="45" width="133" height="123" rx="13" transform="rotate(12 100 45)" fill="#fffdfa" stroke="#c8d6ca" stroke-width="3"/><path d="M120 81L206 99M115 101L201 119M111 122L192 140" stroke="#aec7bc" stroke-width="5" stroke-linecap="round"/><path d="M154 50L191 42L203 54L165 63L154 50Z" fill="#ef8d78"/><path d="M153 49L139 15" stroke="#df766c" stroke-width="7" stroke-linecap="round"/></svg></div></div>
@@ -4736,5 +4880,153 @@ renderDictionary();renderGrammarLibrary();renderSavedNotes();setTrainingMode('or
   }
   countOpening();
 })();
+
+</script><script>
+/* Iridescent Theme Gallery | Nheo Bí's Word Garden
+   Themes live in the same localStorage namespace as each learner's progress.
+   This file contains no remote requests, trackers or fonts. */
+(()=>{
+'use strict';
+const allowed=new Set(['day','night','dream']);
+const button=document.getElementById('darkBtn');
+if(!button||document.getElementById('nheoThemeOverlay'))return;
+const profileKey=(key)=>{
+  if(typeof nheoKey==='function')return nheoKey(key);
+  let active='legacy';try{active=localStorage.getItem('nheobi.wordgarden.active.v1')||'legacy'}catch(_){}
+  return active==='legacy'?'b11studio_'+key:'b11studio_profile_'+active+'_'+key;
+};
+const getVal=(key,fallback)=>{try{const val=localStorage.getItem(profileKey(key));return val===null?fallback:JSON.parse(val)}catch(_){return fallback}};
+const putVal=(key,val)=>{try{localStorage.setItem(profileKey(key),JSON.stringify(val))}catch(_){}};
+const savedTheme=getVal('theme-v1',null);
+let active=allowed.has(savedTheme)?savedTheme:(document.body.classList.contains('dark')?'night':'day');
+let effects=getVal('dream-effects-v1',!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
+let staged=active;
+let firstPrompt=getVal('theme-intro-seen-v1',false);
+
+const atmosphere=document.createElement('div');
+atmosphere.className='nheo-dream-atmosphere';
+atmosphere.setAttribute('aria-hidden','true');
+atmosphere.innerHTML='<span class="nheo-dream-glow one"></span><span class="nheo-dream-glow two"></span><span class="nheo-dream-glow three"></span>';
+const bubblePositions=[[4,14,35,8],[96,14,57,11],[84,72,27,10],[12,80,41,11],[43,90,19,13],[72,42,14,9],[55,5,17,12]];
+const petalPositions=[[7,9,15,-19],[93,37,19,40],[24,69,16,-55],[70,86,15,22],[91,94,13,-27],[13,53,19,39],[57,29,11,14]];
+bubblePositions.forEach(([x,y,size,t],i)=>{const el=document.createElement('span');el.className='nheo-dream-bubble';el.style.cssText=`--bubble-x:${x}%;--bubble-y:${y}%;--bubble-size:${size}px;--bubble-duration:${t}s;animation-delay:${-i*1.3}s`;atmosphere.appendChild(el)});
+petalPositions.forEach(([x,y,size,angle],i)=>{const el=document.createElement('span');el.className='nheo-dream-petal';el.style.cssText=`--petal-x:${x}%;--petal-y:${y}%;--petal-size:${size}px;--petal-angle:${angle}deg;--petal-duration:${9+i*2}s;animation-delay:${-i*1.8}s`;atmosphere.appendChild(el)});
+document.body.prepend(atmosphere);
+
+// The hero artwork is original inline SVG, so it works offline and does not display reference-photo watermarks.
+const illustration=`<svg viewBox="0 0 390 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hoa thủy tinh hồng, mặt nước và sứa pha lê trong khu vườn mộng">
+ <defs>
+   <linearGradient id="gdStem" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b3eed8"/><stop offset=".48" stop-color="#4ba9a2"/><stop offset="1" stop-color="#d2ffe9"/></linearGradient>
+   <linearGradient id="gdGlass" x1="0" y1="0" x2=".93" y2=".8"><stop stop-color="#fff7fa" stop-opacity=".87"/><stop offset=".35" stop-color="#ffd2e8" stop-opacity=".82"/><stop offset=".71" stop-color="#d7d3fc" stop-opacity=".64"/><stop offset="1" stop-color="#fbb0d4" stop-opacity=".77"/></linearGradient>
+   <linearGradient id="gdWater" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#d4eefa" stop-opacity=".12"/><stop offset="1" stop-color="#a6d5f2" stop-opacity=".57"/></linearGradient>
+   <radialGradient id="gdPearl" cx=".32" cy=".25" r=".78"><stop stop-color="white"/><stop offset=".2" stop-color="#f6daff"/><stop offset=".75" stop-color="#b4d9f9" stop-opacity=".8"/><stop offset="1" stop-color="#fcefff" stop-opacity=".1"/></radialGradient>
+ </defs>
+ <ellipse cx="215" cy="246" rx="170" ry="17" fill="#82c3d2" opacity=".18"/>
+ <path d="M12 252 Q91 229 173 246T375 247" fill="none" stroke="#fff" opacity=".82" stroke-width="3"/>
+ <path d="M16 257 Q104 244 184 253T360 259" fill="none" stroke="#b7d6e2" opacity=".54" stroke-width="2"/>
+ <!-- distant jellyfish, based on translucent aquatic forms -->
+ <g opacity=".6" transform="translate(236 43) rotate(11)">
+   <path d="M-21 37 Q-29 -3 8 -9 Q46 -10 51 31 Q37 43 18 42Z" fill="url(#gdPearl)" stroke="#fff7" stroke-width="2"/>
+   <path d="M-18 33 C-21 83 -40 92 -27 135 M-5 36 C-3 86 -20 105 -12 138 M14 39 C20 81 7 98 15 130 M33 38 C36 65 51 96 36 141" fill="none" stroke="#aec8ee" stroke-width="2"/>
+   <ellipse cx="14" cy="37" rx="33" ry="9" fill="#fac9ee" opacity=".52" stroke="#fff"/>
+ </g>
+ <!-- glass stems -->
+ <path d="M132 247 C130 186 142 149 137 88 M180 254 C186 183 188 136 196 81 M209 252 C220 194 242 160 258 114" fill="none" stroke="url(#gdStem)" stroke-width="6" stroke-linecap="round"/>
+ <path d="M137 193 Q82 158 74 175 Q96 211 141 209 M197 183 Q253 140 257 153 Q244 190 196 200" fill="url(#gdWater)" stroke="#a5d8c8" stroke-width="2"/>
+ <!-- three translucent crystal blooms -->
+ <g transform="translate(138 82) rotate(-12)">
+   <path d="M0 21 C-35 -21 -38 -51 -13 -43 C0 -37 3 -24 0 -9 C7 -42 28 -58 36 -40 C51 -22 13 20 0 21Z" fill="url(#gdGlass)" stroke="#fff" stroke-width="2.5"/>
+   <path d="M0 21 C-62 20 -72 -18 -37 -27 C-22 -31 -11 -17 0 -5 C10 -27 24 -29 46 -13 C59 2 22 34 0 21Z" fill="url(#gdGlass)" stroke="#e9a0d6" stroke-opacity=".76" stroke-width="2.5"/>
+   <path d="M-30 -15 Q-9 -15 0 16 Q23 -3 27 -31" fill="none" stroke="#fff" stroke-opacity=".82" stroke-width="2"/>
+   <circle cy="19" r="5" fill="#e5f7e9"/>
+ </g>
+ <g transform="translate(197 65) rotate(12)">
+   <path d="M0 27 C-30 -8 -32 -50 -5 -54 C14 -51 11 -20 0 -3 C12 -33 30 -44 40 -21 Q51 14 0 27Z" fill="url(#gdGlass)" stroke="white" stroke-width="2.5"/>
+   <path d="M0 26 Q-63 34 -57 -10 C-49 -30 -23 -26 0 -8 Q32 -42 58 -12 Q54 30 0 26Z" fill="url(#gdGlass)" stroke="#f3a9d4" stroke-width="3"/>
+   <path d="M-49 -11 Q-19 -7 -2 21 Q30 -4 50 -12" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="2.3"/>
+   <circle cy="23" r="5" fill="#e5f7e9"/>
+ </g>
+ <g transform="translate(257 108) scale(.85) rotate(25)">
+   <path d="M0 23 Q-38 -12 -19 -38 Q1 -58 4 -11 Q22 -48 38 -25 Q49 5 0 23Z" fill="url(#gdGlass)" stroke="white" stroke-width="2.5"/>
+   <path d="M0 24 Q-47 23 -54 -6 Q-40 -33 -8 -13 Q32 -41 53 -6 Q38 27 0 24Z" fill="url(#gdGlass)" stroke="#eeb3d8" stroke-width="3"/>
+   <circle cy="22" r="5" fill="#e5f7e9"/>
+ </g>
+ <!-- pearl bubbles -->
+ <circle cx="297" cy="169" r="23" fill="url(#gdPearl)" stroke="white" stroke-opacity=".8"/>
+ <circle cx="76" cy="119" r="13" fill="url(#gdPearl)" stroke="white" stroke-opacity=".8"/>
+ <circle cx="333" cy="108" r="10" fill="url(#gdPearl)" stroke="white" stroke-opacity=".8"/>
+ <circle cx="322" cy="227" r="7" fill="url(#gdPearl)" stroke="white"/>
+ <path d="M306 165 l9 -15 M73 115 l5 -5 M335 105 l4 -5" stroke="white" stroke-linecap="round" stroke-width="3" opacity=".9"/>
+ <!-- loose cherry petals -->
+ <path d="M345 31 Q359 23 361 36 Q351 48 345 31" fill="#ffbad9" opacity=".9"/>
+ <path d="M67 48 Q58 34 71 27 Q82 39 67 48" fill="#f8aed4" opacity=".76"/>
+ <path d="M345 198 Q357 185 364 196 Q356 211 345 198" fill="#ffc8e4" opacity=".84"/>
+ </svg>`;
+const hero=document.querySelector('.hero');if(hero){const scene=document.createElement('div');scene.className='garden-scene';scene.setAttribute('aria-hidden','true');scene.innerHTML=illustration;hero.appendChild(scene)}
+
+const modal=document.createElement('div');modal.id='nheoThemeOverlay';modal.className='nheo-theme-overlay';modal.setAttribute('hidden','');modal.innerHTML=`<section class="nheo-theme-dialog" role="dialog" aria-modal="true" aria-labelledby="nheoThemeTitle">
+  <div class="nheo-theme-header"><div><h2 id="nheoThemeTitle">🎨 Chọn khu vườn của em</h2><p>Ba không gian học tập, một bộ bài học. Giao diện sẽ được ghi nhớ riêng cho hồ sơ đang sử dụng.</p></div><button class="nheo-theme-close" id="nheoThemeClose" type="button" aria-label="Đóng hộp chọn giao diện">×</button></div>
+  <div class="nheo-theme-options" role="radiogroup" aria-label="Ba giao diện">
+    <button class="nheo-theme-option" data-theme-option="day" role="radio" type="button" aria-checked="false"><span class="nheo-theme-miniature day"></span><strong>☀️ Basic Day</strong><small>Sáng rõ, nhẹ mắt, dễ tập trung học ban ngày</small></button>
+    <button class="nheo-theme-option" data-theme-option="night" role="radio" type="button" aria-checked="false"><span class="nheo-theme-miniature night"></span><strong>🌙 Basic Night</strong><small>Xanh đêm, chữ tương phản tốt, học buổi tối</small></button>
+    <button class="nheo-theme-option" data-theme-option="dream" role="radio" type="button" aria-checked="false"><span class="nheo-theme-miniature dream"><span class="mini-flower">🌸</span></span><strong>🫧 Iridescent Dream Garden</strong><small>Hoa thủy tinh, sứa ánh ngọc, sắc hồng–xanh–tím và cánh hoa nhẹ</small></button>
+  </div>
+  <div class="nheo-theme-footer"><label class="nheo-theme-effects"><input type="checkbox" id="nheoDreamEffects" checked> Bật hiệu ứng cánh hoa, bong bóng (chỉ theme Dream)</label><button class="nheo-theme-apply" id="nheoThemeApply" type="button">✓ Dùng giao diện này</button></div>
+  <p class="nheo-theme-note">Chỉ đổi hình thức, không xóa bài đã học, từ vựng, ngữ pháp hoặc bản nháp. Có thể thay đổi bất cứ lúc nào bằng nút “🎨 Giao diện”.</p>
+ </section>`;
+document.body.appendChild(modal);
+const selectButtons=[...modal.querySelectorAll('[data-theme-option]')];
+const effectsInput=modal.querySelector('#nheoDreamEffects');
+const setOption=(newTheme)=>{if(!allowed.has(newTheme))return;staged=newTheme;selectButtons.forEach(b=>b.setAttribute('aria-checked',String(b.dataset.themeOption===newTheme)))};
+const syncEffects=()=>{document.body.dataset.effects=effects?'on':'off';effectsInput.checked=Boolean(effects)};
+function applyTheme(theme,persist){
+ if(!allowed.has(theme))theme='day';active=theme;
+ document.body.dataset.theme=theme;
+ document.body.classList.toggle('dark',theme==='night');
+ if(typeof state!=='undefined'){state.dark=theme==='night'}
+ if(persist){putVal('theme-v1',theme);putVal('dream-effects-v1',effects);if(typeof save==='function')save('dark',theme==='night');}
+ const tint=document.querySelector('meta[name="theme-color"]');if(tint)tint.content=theme==='night'?'#172736':theme==='dream'?'#e9dff9':'#f7fbf8';
+ button.textContent='🎨 Giao diện';button.title='Chọn một trong ba giao diện';button.setAttribute('aria-haspopup','dialog');button.setAttribute('aria-controls','nheoThemeOverlay');
+ syncEffects();
+}
+let lastFocus=null;
+function openThemePicker(){
+ lastFocus=document.activeElement;setOption(active);syncEffects();modal.hidden=false;document.body.classList.add('nheo-dialog-open');modal.querySelector('#nheoThemeClose').focus();
+}
+function closeThemePicker(){modal.hidden=true;document.body.classList.remove('nheo-dialog-open');if(lastFocus&&typeof lastFocus.focus==='function')lastFocus.focus()}
+selectButtons.forEach(b=>b.addEventListener('click',()=>setOption(b.dataset.themeOption)));
+modal.querySelector('#nheoThemeClose').addEventListener('click',closeThemePicker);
+modal.addEventListener('click',e=>{if(e.target===modal)closeThemePicker()});
+modal.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){e.preventDefault();closeThemePicker();return;}
+ if(e.key==='Tab'){
+ const candidates=[...modal.querySelectorAll('button:not([disabled]),input:not([disabled])')];const first=candidates[0],last=candidates[candidates.length-1];
+ if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+ else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+ }
+ if(['ArrowLeft','ArrowUp','ArrowRight','ArrowDown'].includes(e.key) && e.target.closest('[data-theme-option]')){
+  e.preventDefault();const idx=selectButtons.findIndex(b=>b.dataset.themeOption===staged);const delta=['ArrowRight','ArrowDown'].includes(e.key)?1:-1;const next=selectButtons[(idx+delta+3)%3];setOption(next.dataset.themeOption);next.focus();
+ }
+});
+modal.querySelector('#nheoThemeApply').addEventListener('click',()=>{effects=effectsInput.checked;applyTheme(staged,true);putVal('theme-intro-seen-v1',true);closeThemePicker()});
+button.onclick=openThemePicker;
+button.type='button';
+applyTheme(active,false);
+// Show the theme chooser once, after existing onboarding/profile dialogs have closed.
+function maybeOfferFirstTheme(){
+ if(firstPrompt)return;
+ const otherOpen=[...document.querySelectorAll('.nheo-backdrop')].some(x=>!x.hidden);
+ if(otherOpen)return;
+ firstPrompt=true;putVal('theme-intro-seen-v1',true);openThemePicker();
+}
+if(!firstPrompt){
+ let openAttempts=0;
+ const check=()=>{if(firstPrompt)return;openAttempts++;
+  if(!document.hidden)maybeOfferFirstTheme();if(!firstPrompt&&openAttempts<240)setTimeout(check,500)};
+ setTimeout(check,650);
+}
+window.NheoThemes={getTheme:()=>active,setTheme:(name)=>applyTheme(name,true),open:openThemePicker};
+})();
+
 
 </script></body></html>
